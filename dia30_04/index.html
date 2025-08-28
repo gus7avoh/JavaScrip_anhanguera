@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/JavaScript" src="javaS.js" defer></script>
+    <title>Document</title>
+    <style>
+        #conteudo {
+            display: flex;
+            flex-direction: column; 
+            gap: 10px; 
+            width: 200px;
+        }
+
+        #nome, #idade {
+            width: 100%;
+            border-radius: 10px;
+            padding: 5px;
+            font-size: 1em;
+            font-weight: bold;
+            max-width: auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="conteudo">
+        <label for="nome">Nome:</label>
+        <input id="nome" type="text">
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade">
+    </div>
+</body>
+</html>
